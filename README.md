@@ -49,11 +49,11 @@ Dosen pengampu: Dr. Siscka Elvyanti, M.T.
 Butuh compiler g++ yang mendukung C++11 (misalnya MinGW-w64 di Windows).
 
 ```
-g++ bank_sampah.cpp -o bank_sampah
-.\bank_sampah
+g++ bank_sampah_uas.cpp -o bank_sampah_uas
+.\bank_sampah_uas
 ```
 
-Di Linux/macOS, jalankan dengan `./bank_sampah`.
+Di Linux/macOS, jalankan dengan `./bank_sampah_uas`.
 
 Jalankan program di folder yang sama dengan `nasabah.txt` dan `riwayat.txt` supaya data uji ikut terbaca. Kalau kedua file itu tidak ada, program tetap berjalan dengan data kosong dan akan membuat file baru saat data pertama disimpan.
 
@@ -80,7 +80,7 @@ Keterangan kolom:
 
 | File/folder | Isi |
 |---|---|
-| `bank_sampah.cpp` | Kode program |
+| `bank_sampah_uas.cpp` | Kode program |
 | `nasabah.txt`, `riwayat.txt` | Data uji awal (5 nasabah, 9 riwayat) |
 | `flowchart/` | Flowchart alur utama, setoran, penarikan, dan bubble sort |
 | Laporan dan PPT | Dokumen UAS |
