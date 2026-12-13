@@ -1,0 +1,5 @@
+N001|Siti Aminah|171600.00|57.00|1
+N002|Budi Santoso|20000.00|5.00|1
+N003|Dewi Lestari|16000.00|8.00|1
+N004|Agus Pratama|88000.00|55.00|1
+N005|Rina Marlina|9000.00|6.00|1
